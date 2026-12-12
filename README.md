@@ -81,11 +81,11 @@ python3 tools/run_android.py --app clinic
 ```
 
 ```bash
-dotnet build src/NuvyntraLabs.Lumina.Bank/NuvyntraLabs.Lumina.Bank.csproj -f net10.0-android -p:RuntimeIdentifier=android-arm64
+dotnet build src/NuvyntraLabs.Lumina.Bank/NuvyntraLabs.Lumina.Bank.csproj -f net11.0-android -p:RuntimeIdentifier=android-arm64
 ```
 
 ```bash
-dotnet build src/NuvyntraLabs.Lumina.Market/NuvyntraLabs.Lumina.Market.csproj -f net10.0-maccatalyst
+dotnet build src/NuvyntraLabs.Lumina.Market/NuvyntraLabs.Lumina.Market.csproj -f net11.0-maccatalyst
 ```
 
 ## Stack
